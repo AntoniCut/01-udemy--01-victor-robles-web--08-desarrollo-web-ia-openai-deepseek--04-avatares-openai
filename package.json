@@ -17,7 +17,8 @@
     "openai",
     "javascript",
     "nodejs",
-    "express"
+    "express",
+    "axios"
   ],
   "author": "AntonyDev",
   "license": "ISC",
