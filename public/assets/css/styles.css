@@ -1,0 +1,130 @@
+/*
+    *  --------------------------------------------------------  *
+    *  -----  /styles.css  /public/assets/css/styles.css  -----  *
+    *  --------------------------------------------------------  *
+ */
+
+
+:root {
+    font-size: 10px;
+
+   
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9;
+    font-family: 'lucida sans', 'lucida sans regular', 'lucida grande', 'lucida sans unicode', Arial, sans-serif;
+    font-size: 1.8rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 40rem;
+    padding: 3rem;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-size: 2.4rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.avatar-box {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 22rem;
+    height: 22rem;
+    margin: 2rem auto;
+    border-radius: 100%;
+    background-color: #e0e0e0;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.loading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    font-size: 1.6rem;
+    color: #666;
+}
+
+.placeholder {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    font-size: 1.6rem;
+    color: #999;
+    font-style: italic;
+    text-align: center;
+    padding: 0 2rem;
+}
+
+.avatar-image {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-image.is-visible {
+    display: block;
+}
+
+.avatar-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.category-selector {
+    width: 100%;
+    padding: 1.2rem;
+    margin-top: 2rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1.4rem;
+    color: #333;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    outline: none;
+}
+
+.btn-generate {
+    width: 100%;
+    margin-top: 2rem;
+    padding: 1.2rem 0;
+    font-size: 1.6rem;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 300ms ease-in-out;
+}
+
+.btn-generate:hover {
+    background-color: #0056b3;
+}

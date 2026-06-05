@@ -1,0 +1,65 @@
+<!--  
+    *  ---------------------------------------------  *
+    *  -----  /index.html  /public/index.html  -----  *
+    *  ---------------------------------------------  *
+-->
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/x-icon" href="./assets/img/user-avatar-icon-16x16.png" />
+    <title> Avatar con AI - Preferencias de usuario </title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <script src="./assets/js/main.js" defer> </script>
+
+</head>
+
+<body>
+
+
+    <section class="container" id="user-preferences-section">
+
+        <h1 class="title"> 
+            Preferencias de usuario 
+        </h1>
+
+        <div class="avatar-box">
+
+            <span class="placeholder">
+                Aquí verás tu avatar
+            </span>
+
+            <span class="loading">
+                Cargando...
+            </span>
+
+            <img 
+                class="avatar-image" 
+                alt="Avatar generado" 
+            />
+
+        </div>
+
+        <select  class="category-selector">
+            <option value="hombre"> Hombre </option>
+            <option value="mujer"> Mujer </option>
+            <option value="animal"> Animal </option>
+            <option value="objeto"> Objeto </option>
+        </select>
+
+        <button class="btn-generate">
+            Generar Avatar con IA
+        </button>
+
+    </section>
+
+
+</body>
+
+</html>
