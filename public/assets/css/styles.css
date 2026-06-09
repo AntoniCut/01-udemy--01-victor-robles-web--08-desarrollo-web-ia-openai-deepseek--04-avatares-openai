@@ -8,8 +8,30 @@
 :root {
     font-size: 10px;
 
+     /* Transiciones */
+    --page-transition-duration: 1000ms;
+    --page-transition-easing: ease-in-out;
    
 }
+
+
+/*  -----  view transitions  -----  */
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root),
+::view-transition-group(root),
+::view-transition-old(*),
+::view-transition-new(*),
+::view-transition-group(*) {
+    animation-duration: var(--page-transition-duration);
+    animation-timing-function: var(--page-transition-easing);
+}
+
+
+/*  -----  Reset y estilos globales  -----  */
 
 * {
     margin: 0;
