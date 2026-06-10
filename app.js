@@ -145,11 +145,10 @@ const handleGenerateImage = async (req, res) => {
             'https://api.openai.com/v1/images/generations',
 
             {
-                model: 'dall-e-2',
+                model: 'gpt-image-1',
                 prompt: promptForAvatar,
                 n: 1,
-                size: '256x256',
-                response_format: 'url'
+                size: '1024x1024'
             },
 
             {
@@ -161,12 +160,12 @@ const handleGenerateImage = async (req, res) => {
         );
 
 
-        /** -----  `Url de la imagen generada devuelta por OpenAI`  ----- */
-        const imageUrl = response.data.data[0].url;
+        /** -----  `Imagen en base64 devuelta por OpenAI`  ----- */
+        const imageBase64 = response.data.data[0].b64_json;
 
         res.json({
             success: true,
-            imageUrl
+            imageBase64
         });
 
     }

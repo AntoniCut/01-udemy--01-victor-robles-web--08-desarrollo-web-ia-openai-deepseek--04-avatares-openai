@@ -8,10 +8,23 @@
 :root {
     font-size: 10px;
 
-     /* Transiciones */
+    /* Fondos */
+    --color-bg-body:        #f4f4f9;
+    --color-bg-panel:       #ffffff;
+
+    /* Separador / acento */
+    --bg-tech-item-separator: #007bff;
+
+    /* Botón */
+    --color-btn-bg:         #007bff;
+    --color-btn-bg-hover:   #0056b3;
+
+    /* Textos generales */
+    --color-text-header:    #007bff;
+
+    /* Transiciones */
     --page-transition-duration: 1000ms;
     --page-transition-easing: ease-in-out;
-   
 }
 
 
@@ -40,31 +53,149 @@
 }
 
 body {
-    height: 100dvh;
+    min-height: 100dvh;
+    margin: 2rem 0;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    background-color: #f9f9f9;
-    font-family: 'lucida sans', 'lucida sans regular', 'lucida grande', 'lucida sans unicode', Arial, sans-serif;
-    font-size: 1.8rem;
+    justify-content: space-around;
+    background-color: var(--color-bg-body);
+    font-family: Helvetica, sans-serif, Arial;
 }
+
+@media(min-width: 480px) {
+    body {
+        margin: 0;
+    }
+}
+
+
+/*  -----  Layout principal  -----  */
+.layout__header-project {
+    width: 95%;
+    max-width: 80rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    background-color: var(--color-bg-panel);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header__title-project {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-text-header);
+    text-align: center;
+}
+
+/*  -----  Tech stack icons  -----  */
+
+.header__tech-stack {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.tech-item {
+    height: 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.tech-item--separator {
+    width: 0.15rem;
+    height: 6rem;
+    background-color: var(--bg-tech-item-separator);
+}
+
+.tech-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+    transition: transform 300ms ease;
+}
+
+.tech-icon--deepseek {
+    width: 6rem;
+    height: 1.5;
+}
+
+.tech-icon:hover {
+    transform: scale(1.1);
+}
+
+.tech-name {
+    font-size: 1.2rem;
+    color: var(--color-text-header);
+    font-weight: 500;
+}
+
+@media(min-width: 480px) {
+    .tech-item--separator {
+        width: 0.3rem;
+    }
+    .tech-icon {
+        width: 3rem;
+        height: 3rem;
+    }
+    .tech-name {
+        font-size: 1.4rem;
+    }
+}
+
+@media(min-width: 768px) {
+    .tech-icon {
+        width: 3rem;
+        height: 3rem;
+    }
+    .tech-name {
+        font-size: 1.6rem;
+    }
+}
+
+
+
+/* -----  Contenido principal  -----  */
 
 .container {
     width: 100%;
     max-width: 40rem;
     padding: 3rem;
     text-align: center;
-    background-color: #fff;
+    background-color: var(--color-bg-panel);
     border-radius: 1rem;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
+.header {
+    width: 100%;
+    min-height: 10rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    color: var(--color-text-header);
+    margin-bottom: 1rem;
+    background-color: var(--color-bg-body);
+}
+
 .title {
-    font-size: 2.4rem;
+    font-size: 2rem;
     font-weight: bold;
     margin-bottom: 2rem;
-    color: #333;
+    color: var(--color-text-header);
 }
 
 .avatar-box {
@@ -82,10 +213,14 @@ body {
 }
 
 .loading {
+    min-width: 15rem;
+    padding-left: 2rem;
+    text-align: left;
+    white-space: nowrap;
+    font-family: 'Courier New', Courier, monospace;
     position: absolute;
     top: 50%;
     left: 50%;
-
     transform: translate(-50%, -50%);
     font-size: 1.6rem;
     color: #666;
@@ -140,7 +275,7 @@ body {
     padding: 1.2rem 0;
     font-size: 1.6rem;
     color: #fff;
-    background-color: #007bff;
+    background-color: var(--color-btn-bg);
     border: none;
     border-radius: 5px;
     cursor: pointer;
@@ -148,5 +283,5 @@ body {
 }
 
 .btn-generate:hover {
-    background-color: #0056b3;
+    background-color: var(--color-btn-bg-hover);
 }

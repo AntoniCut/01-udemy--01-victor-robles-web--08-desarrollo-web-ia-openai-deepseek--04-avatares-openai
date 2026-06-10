@@ -70,8 +70,23 @@
         $placeholder.style.display = 'none';
         $avatarImage.classList.remove('is-visible');
 
-        //  -----  Mostrar el indicador de carga  -----
+        //  -----  Mostrar el indicador de carga con animación de puntos  -----
         $loading.style.display = 'block';
+        $loading.textContent = 'Generando.';
+
+        /** @type {number} - `contador de puntos para la animación de "Generando..."` */
+        let dots = 1;
+
+        /** @type {ReturnType<typeof setInterval> | undefined} - `intervalo que actualiza los puntos del mensaje "Generando..."` */
+        const typingInterval = setInterval(() => {
+
+            //  -----  Ciclar entre 1, 2 y 3 puntos  -----
+            dots = (dots % 3) + 1;
+
+            //  -----  Actualizar el texto del mensaje "Generando..." con los puntos correspondientes  -----
+            $loading.textContent = `Generando${'.'.repeat(dots)}`;
+
+        }, 500);
 
 
         //  -----  Enviar la solicitud al backend  -----
@@ -129,6 +144,9 @@
         }
 
         finally {
+
+            //  -----  Detener la animación de puntos  -----
+            clearInterval(typingInterval);
 
             //  -----  Ocultar el indicador de carga  -----
             $loading.style.display = 'none';
