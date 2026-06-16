@@ -22,110 +22,112 @@
 
 <body>
 
+    <div class="layout">
 
-    <header class="layout__header-project">
 
-        <h1 class="header__title-project">
-            Desarrollo Web con IA
-        </h1>
+        <header class="layout__header-project">
 
-        <div class="header__tech-stack">
-            
-            <div class="tech-item">
-                <img src="./assets/img/openai-platform.svg" alt="OpenAI" class="tech-icon">
-                <span class="tech-name"> OpenAI </span>
+            <h1 class="header__title-project">
+                Desarrollo Web con IA
+            </h1>
+
+            <div class="header__tech-stack">
+                
+                <div class="tech-item">
+                    <img src="./assets/img/openai-platform.svg" alt="OpenAI" class="tech-icon">
+                    <span class="tech-name"> OpenAI </span>
+                </div>
+                
+                <div class="tech-item">
+                    <img src="./assets/img/deepseek.png" alt="DeepSeek" class="tech-icon">
+                    <span class="tech-name"> DeepSeek </span>
+                </div>
+
+                <div class="tech-item tech-item--separator">
+                    <!--  -----  Separador  -----  -->  
+                </div>
+                
+                <div class="tech-item">
+                    <img src="./assets/img/javascript.svg" alt="JavaScript" class="tech-icon">
+                    <span class="tech-name"> JavaScript </span>
+                </div>
+                
+                <div class="tech-item">
+                    <img src="./assets/img/nodejs-icon.ico" alt="NodeJS" class="tech-icon">
+                    <span class="tech-name"> NodeJS </span>
+                </div>
+
+                <div class="tech-item">
+                    <img src="./assets/img/express.png" alt="Express" class="tech-icon">
+                    <span class="tech-name"> Express </span>
+                </div>
+
+                <div class="tech-item tech-item--separator">
+                    <!--  -----  Separador  -----  -->  
+                </div>
+
+                <div class="tech-item">
+                    <img src="./assets/img/github.svg" alt="GitHub" class="tech-icon">
+                    <span class="tech-name"> GitHub </span>
+
+                </div>
+
             </div>
-            
-            <div class="tech-item">
-                <img src="./assets/img/deepseek.png" alt="DeepSeek" class="tech-icon">
-                <span class="tech-name"> DeepSeek </span>
-            </div>
-
-            <div class="tech-item tech-item--separator">
-                <!--  -----  Separador  -----  -->  
-            </div>
-            
-            <div class="tech-item">
-                <img src="./assets/img/javascript.svg" alt="JavaScript" class="tech-icon">
-                <span class="tech-name"> JavaScript </span>
-            </div>
-            
-            <div class="tech-item">
-                <img src="./assets/img/nodejs-icon.ico" alt="NodeJS" class="tech-icon">
-                <span class="tech-name"> NodeJS </span>
-            </div>
-
-            <div class="tech-item">
-                <img src="./assets/img/express.png" alt="Express" class="tech-icon">
-                <span class="tech-name"> Express </span>
-            </div>
-
-            <div class="tech-item tech-item--separator">
-                <!--  -----  Separador  -----  -->  
-            </div>
-
-            <div class="tech-item">
-                <img src="./assets/img/github.svg" alt="GitHub" class="tech-icon">
-                <span class="tech-name"> GitHub </span>
-
-            </div>
-
-        </div>
-
-    </header>
-
-
-    
-    <section class="container" id="user-preferences-section">
-
-        <!--  ----  Header  -----   -->
-        <header class="header">
-
-            <img 
-                class="header__icon" 
-                src="./assets/img/user-avatar-icon-40x40.avif"
-                alt="Ícono de Dieta Equilibrada" width="40" height="40"
-            >
-
-            <h2 class="title"> 
-                Avatares OpenAI
-                <br>
-                Preferencias de Usuario
-            </h2>
 
         </header>
+
+    
+        <section class="container" id="user-preferences-section">
+
+            <!--  ----  Header  -----   -->
+            <header class="header">
+
+                <img 
+                    class="header__icon" 
+                    src="./assets/img/user-avatar-icon-40x40.avif"
+                    alt="Ícono de Dieta Equilibrada" width="40" height="40"
+                >
+
+                <h2 class="title"> 
+                    Avatares OpenAI
+                    <br>
+                    Preferencias de Usuario
+                </h2>
+
+            </header>
         
 
-        <div class="avatar-box">
+            <div class="avatar-box">
 
-            <span class="placeholder">
-                Aquí verás tu avatar
-            </span>
+                <span class="placeholder">
+                    Aquí verás tu avatar
+                </span>
 
-            <span class="loading">
-                Generando...
-            </span>
+                <span class="loading">
+                    Generando...
+                </span>
 
-            <img 
-                class="avatar-image" 
-                alt="Avatar generado" 
-            />
+                <img 
+                    class="avatar-image" 
+                    alt="Avatar generado" 
+                />
 
-        </div>
+            </div>
 
-        <select  class="category-selector">
-            <option value="hombre"> Hombre </option>
-            <option value="mujer"> Mujer </option>
-            <option value="animal"> Animal </option>
-            <option value="objeto"> Objeto </option>
-        </select>
+            <select  class="category-selector">
+                <option value="hombre"> Hombre </option>
+                <option value="mujer"> Mujer </option>
+                <option value="animal"> Animal </option>
+                <option value="objeto"> Objeto </option>
+            </select>
 
-        <button class="btn-generate">
-            Generar Avatar con IA
-        </button>
+            <button class="btn-generate">
+                Generar Avatar con IA
+            </button>
 
-    </section>
+        </section>
 
+    </div>
 
 </body>
 
